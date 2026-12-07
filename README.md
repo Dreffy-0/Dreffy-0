@@ -30,5 +30,6 @@ Atualmente direcionando minha carreira para oportunidades de **TI Júnior** nas 
 ---
 
 ### 📫 Contato
+- **Portfólio:** [dreffy-0.github.io/portfolio-frederico](https://dreffy-0.github.io/portfolio-frederico/)
 - **LinkedIn:** [linkedin.com/in/frederico-augusto-ferreira](https://www.linkedin.com/in/frederico-augusto-ferreira/)
 - **E-mail:** fredericoaugustoferraz@gmail.com
