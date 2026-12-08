@@ -22,6 +22,8 @@ Atualmente direcionando minha carreira para oportunidades de **TI Júnior** nas 
 ---
 
 ### 📌 Projetos em Destaque
+
+- **[qa-portfolio-suite](https://github.com/Dreffy-0/qa-portfolio-suite)** — Suíte prática de QA com casos de teste BDD/Gherkin, testes de API REST, automação E2E com Playwright e CI no GitHub Actions.
 - **[hortifood_projetoFInal](https://github.com/Dreffy-0/hortifood_projetoFInal)** — Aplicação Full Stack (NestJS, TypeORM, SQLite, JWT, React e TypeScript).
 - **[lista-de-compras](https://github.com/Dreffy-0/lista-de-compras)** — App mobile de lista de compras em React Native + TypeScript.
 - **[TodoApp](https://github.com/Dreffy-0/TodoApp)** — Aplicação prática em Python.
